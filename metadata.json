@@ -1,0 +1,8 @@
+{
+  "name": "Document Auto-Filler AI (Rev.3 - 3v3_R.0)_115412",
+  "description": "An AI-powered tool that automatically matches and fills data from source documents into target templates (PDF/Images) using Gemini Vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
